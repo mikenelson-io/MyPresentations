@@ -1,0 +1,17 @@
+Stop Clicking, Start Scripting: PowerShell for Real People
+Description
+How many times did you copy files to 20 servers last week? Or click through the same dialog boxes to check disk space? Or manually update user accounts one by one?
+PowerShell can do all that stuff while you grab coffee.
+I'm not here to teach you every PowerShell command ever written. I'm here to show you the 20% that'll solve 80% of your daily headaches. The stuff that actually works in the real world when you're under pressure and need results fast.
+What you'll learn:
+
+- How to stop being afraid of the command line
+- Five commands that'll handle most of your file and system tasks
+- Writing scripts that don't suck (and actually run when you need them to)
+- Managing remote machines without remote desktop
+- Fixing the same problems I see in every IT shop
+
+This isn't lecture time. We're building things, breaking them, and fixing them. You'll leave with scripts you can use tomorrow.
+Come if you manage Windows servers, deal with user accounts, frequently move files around, or want to stop doing the same boring tasks over and over.
+Don't come if you want to become a PowerShell guru in a few hours. This is practical stuff for busy people.
+Bring a laptop. We're going to make your job easier.
