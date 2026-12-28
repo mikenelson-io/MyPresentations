@@ -1,0 +1,23 @@
+{
+  "branch": "main",
+  "auto_readme_from_year": 2026,
+  "ignore": [],
+  "max_items_per_cell": 8,
+  "collections": {
+    "Articles and Papers": {
+      "icon": "📄",
+      "title": "Articles & Papers",
+      "description": "Written works, technical articles, and research papers"
+    },
+    "Citrix Learning Author Credit": {
+      "icon": "🎓",
+      "title": "Citrix Learning Author Credit",
+      "description": "Official Citrix authored training and learning content"
+    },
+    "MVPDays presentations": {
+      "icon": "🚀",
+      "title": "MVPDays Presentations",
+      "description": "Talks and sessions delivered at MVPDays events"
+    }
+  }
+}

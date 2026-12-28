@@ -1,0 +1,46 @@
+name: Update README tables
+
+# Regenerates the year / collection / event tables in the READMEs whenever
+# folders or files are added, renamed or removed.
+on:
+  push:
+    branches: [main]
+    # Don't re-run for edits that only touch the generated output.
+    paths-ignore:
+      - "README.md"
+      - "**/README.md"
+      - "**/readme.md"
+      - "banner.svg"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# One run at a time so two quick pushes can't race each other's commit.
+concurrency:
+  group: update-readme-tables
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Regenerate tables
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Regenerate README tables
+        run: python3 .github/scripts/update_readme_tables.py
+
+      - name: Commit changes
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          # [skip ci] also keeps the older TOC Generator workflow from re-running on this commit.
+          git commit -m "docs: auto-update README tables [skip ci]"
+          git push || { git pull --rebase origin main && git push; }
