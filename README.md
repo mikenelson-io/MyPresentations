@@ -29,7 +29,7 @@ Presentations, demos, and session content organized by year.
 
 | Year | Contents | Archive |
 |------|----------|---------|
-| 📁 **2026** | 5 folders | [Browse →](https://github.com/mikenelson-io/MyPresentations/tree/main/2026) |
+| 📁 **2026** | 3 folders | [Browse →](https://github.com/mikenelson-io/MyPresentations/tree/main/2026) |
 | 📁 **2025** | 4 folders | [Browse →](https://github.com/mikenelson-io/MyPresentations/tree/main/2025) |
 | 📁 **2024** | 3 folders | [Browse →](https://github.com/mikenelson-io/MyPresentations/tree/main/2024) |
 | 📁 **2023** | 9 folders | [Browse →](https://github.com/mikenelson-io/MyPresentations/tree/main/2023) |
