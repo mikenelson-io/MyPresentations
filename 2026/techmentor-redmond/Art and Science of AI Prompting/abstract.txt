@@ -7,7 +7,7 @@ Mike Nelson
 
 Principal Technical Evangelist & Architect
 
-Pure Storage
+Everpure
 
 Many people believe that just telling and AI Agent that you want it to do something for you using the simplest language will get them good results. Um, no, that's not how it works. So, let's learn the right way to prompt AI for the most creative, descriptive, concise, and intelligent answers that you need and want. Using prompt structures and outlines, we will show real time comparisons with different types of prompts and get some suggestions from the audience on some prompts to try.
 
